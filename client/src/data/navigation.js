@@ -7,7 +7,8 @@ export const navigation = [
   { id: 'services', label: 'Services', href: '#services' },
   { id: 'skills', label: 'Skills', href: '#skills' },
   { id: 'projects', label: 'Projects', href: '#projects' },
-  { id: 'experience', label: 'Journey', href: '#experience' },
+  { id: 'education', label: 'Education', href: '#education' },
+  { id: 'experience', label: 'Experience', href: '#experience' },
   { id: 'certifications', label: 'Certificates', href: '#certifications' },
   { id: 'contact', label: 'Contact', href: '#contact' },
 ];

@@ -4,7 +4,8 @@ import { About } from './components/sections/About';
 import { Services } from './components/sections/Services';
 import { Skills } from './components/sections/Skills';
 import { Projects } from './components/sections/Projects';
-import { Journey } from './components/sections/Journey';
+import { Education } from './components/sections/Education';
+import { Experience } from './components/sections/Experience';
 import { Certifications } from './components/sections/Certifications';
 import { Contact } from './components/sections/Contact';
 import { Footer } from './components/Footer';
@@ -31,7 +32,8 @@ export default function App() {
         <Services />
         <Skills />
         <Projects />
-        <Journey />
+        <Education />
+        <Experience />
         <Certifications />
         <Contact />
       </main>

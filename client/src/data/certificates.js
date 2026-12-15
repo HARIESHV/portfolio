@@ -58,12 +58,12 @@ export const certificates = [
   },
 
   {
-    id: 'generative-ai',
+    id: 'generative-ai-infosys',
     title: 'Generative Artificial Intelligence Course',
     organization: 'Infosys',
     date: 'August 2026 – March 4, 2026',
     description:
-      'In-depth technical course exploring modern Generative AI, Large Language Models (LLMs), prompt engineering, generative multimodal workflows, and AI integration into production software solutions.',
+    'Comprehensive learning experience covering Generative AI fundamentals, Large Language Models (LLMs), prompt engineering, AI agents, RAG architectures, and integrating intelligent AI-powered solutions into modern software applications.',
     file: '/certificates/Gen AI -Infosys.pdf',
     preview: '/certificates/previews/infosys.jpg',
     downloadName: 'Hariesh-V-Infosys-Generative-AI-Certificate.pdf',
