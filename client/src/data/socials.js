@@ -35,3 +35,12 @@ export const socialById = Object.fromEntries(socials.map((social) => [social.id,
 
 export const github = socialById.github;
 export const linkedin = socialById.linkedin;
+export const hackerrank = {
+  id: 'hackerrank',
+  label: 'HackerRank',
+  handle: 'harieshvenkatac1',
+  url: 'https://www.hackerrank.com/profile/harieshvenkatac1',
+  icon: 'HackerRank',
+  available: true,
+  href: 'https://www.hackerrank.com/profile/harieshvenkatac1',
+};

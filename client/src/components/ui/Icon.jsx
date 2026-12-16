@@ -61,6 +61,7 @@ import {
   ZoomIn,
   ZoomOut,
 } from 'lucide-react';
+import { SiHackerrank } from '@icons-pack/react-simple-icons';
 
 /**
  * Explicit icon registry.
@@ -105,6 +106,7 @@ const ICONS = {
   GitBranch,
   Github,
   GraduationCap,
+  HackerRank: SiHackerrank,
   Hexagon,
   Layers,
   Layout,

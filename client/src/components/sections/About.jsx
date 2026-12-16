@@ -1,4 +1,4 @@
-import { profile, github, linkedin } from '../../data/profile';
+import { profile, github, hackerrank } from '../../data/profile';
 import { profileImage } from '../../data/assets';
 import { Icon } from '../ui/Icon';
 import { Section } from '../ui/Section';
@@ -119,7 +119,7 @@ export function About() {
                 </div>
               </div>
 
-              {/* Action Buttons: GitHub & LinkedIn */}
+              {/* Action Buttons: GitHub & HackerRank */}
               <div className="mt-6 pt-5 border-t border-neutral-100 grid grid-cols-2 gap-3">
                 <a
                   href={github.href}
@@ -131,16 +131,17 @@ export function About() {
                   <span>GitHub</span>
                   <Icon name="ArrowUpRight" size={13} className="text-neutral-400" />
                 </a>
+               
                 <a
-                  href={linkedin.href}
+                  href={hackerrank.href}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex h-10 items-center justify-center gap-2 rounded-xl border border-neutral-200 bg-neutral-50 px-3.5 text-sm font-semibold text-neutral-800 transition-all duration-200 hover:border-neutral-300 hover:bg-neutral-100 active:scale-[0.98]"
                 >
-                  <Icon name="Linkedin" size={15} />
-                  <span>LinkedIn</span>
+                  <Icon name="HackerRank" size={15} />
+                  <span>HackerRank</span>
                   <Icon name="ArrowUpRight" size={13} className="text-neutral-400" />
-                </a>
+                  </a>
               </div>
             </div>
           </Reveal>

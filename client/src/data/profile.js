@@ -1,4 +1,4 @@
-import { github, linkedin } from './socials';
+import { github, linkedin, hackerrank } from './socials';
 import { resume } from './assets';
 
 /**
@@ -148,4 +148,4 @@ export const profile = {
   },
 };
 
-export { resume, github, linkedin };
+export { resume, github, linkedin, hackerrank };
